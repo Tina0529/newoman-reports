@@ -1,7 +1,7 @@
 {
   "client": "NEWoMan高輪",
   "client_slug": "newoman-takanawa",
-  "updated_at": "2026-11-09T17:02:07.289794",
+  "updated_at": "2026-12-01T17:05:22.368370",
   "months": [
     {
       "period": "2025年9月",
@@ -738,6 +738,84 @@
       },
       "report_file": "reports/2026-10.html",
       "unanswered_file": "reports/2026-10_unanswered.html"
+    },
+    {
+      "period": "2026年11月",
+      "year_month": "2026-11",
+      "total_messages": 352,
+      "normal_answer_rate": 96.6,
+      "unanswered_rate": 3.4,
+      "good_rating_rate": 100.0,
+      "feedback_rate": 0.3,
+      "daily_average": 11.7,
+      "unique_users": 185,
+      "human_transfer_rate": 0.0,
+      "foreign_language_pct": 16.5,
+      "weekday_counts": [
+        72,
+        38,
+        38,
+        24,
+        41,
+        46,
+        93
+      ],
+      "source_distribution": {
+        "rag_count": 224,
+        "rag_pct": 63.6,
+        "faq_count": 128,
+        "faq_pct": 36.4,
+        "other_count": 0,
+        "other_pct": 0.0
+      },
+      "language_mixing": {
+        "count": 8,
+        "rate": 2.27,
+        "samples": [
+          {
+            "timestamp": "2026-11-21 14:01:11",
+            "question": "喫煙所いきたい",
+            "answer": "ニュウマン高輪の喫煙所は以下の場所にございます。<CITATION file=\"f5a83ec2-d9e2-49b7-8a7b-f40ea1ef9d9d\" filename=\"Internal Knowledge\" page=0 />\n\n| フロア | 備考 |\n|---|---|\n| South・1F | 館外 |\n| South・4F | |\n| North・5F | |\n| North・28F | 電子たばこ・加熱式たばこ専用 |\n| MIMURE・3F | |\n\n詳しい場所はデジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          },
+          {
+            "timestamp": "2026-11-21 11:54:10",
+            "question": "コンベンションホールの行き方",
+            "answer": "TAKANAWA GATEWAY Convention Center（コンベンションホール）についてご案内いたします。\n<CITATION file=\"58546514-4383-4b61-a231-20aaf560982a\" filename=\"Internal Knowledge\" page=0 />\n\n**場所：** THE LINKPILLAR 1 SOUTH　B2F・B1・6F\n\nホールの詳細情報については、TAKANAWA GATEWAY Convention Center 公式ホームページをご確認ください。\n[TAKANAWA GATEWAY Convention Center 公式HP](https://www.takanawagateway-cc.com/)\n\n詳しい行き方は、デジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          },
+          {
+            "timestamp": "2026-11-13 18:49:29",
+            "question": "在NewWoMan 所有的消費滿5500 可以集中退稅嗎",
+            "answer": "感謝您的詢問！以下是關於 NEWoMan 高輪退稅服務的重要說明：\n\n**NEWoMan 高輪的退稅方式**\n\nNEWoMan 高輪**不設集中免稅櫃台**，退稅需在**各店鋪店頭個別辦理**，**不同店鋪的消費金額無法合併計算**。\n<CITATION file=\"8adcae32-34d3-4c73-a4ba-3c14e1cf80a1\" filename=\"NEWoMan高輪共通情報一覧_20261113.md\" page=0 />\n\n也就是說，即使您在館內多家店鋪消費，也**無法將各店的購買金額加總**來達到退稅門檻，必須在**單一店鋪內**達到退稅標準，才可在該店辦理退稅。\n\n**辦理時的注意事項**\n- 僅限當日購買之商品\n- 須由本人持護照親自申請（不可委託他人代辦）\n- 事後補辦或隔日辦理均不受理\n- 各店鋪的退稅對應情況可能有所不同，請直接向各店鋪確認\n\n詳細的免稅服務說明，請參閱：[免稅服務詳情](https://www.lumine.ne.jp/taxfree/)\n\n如有其他問題，歡迎隨時詢問！"
+          },
+          {
+            "timestamp": "2026-11-13 11:09:03",
+            "question": "28階にあがるには？",
+            "answer": "**North 2F にある LUFTBAUM 専用エレベーター**をご利用ください。そのまま 28F（LUFTBAUM）まで直通でお上がりいただけます。\n<CITATION file=\"afe5f511-dd35-4509-a5e3-cc3a11cdda36\" filename=\"North 28・29F【 LUFTBAUM（ルフトバウム）】 .pdf\" page=0 />\n\n詳しい行き方は、デジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          },
+          {
+            "timestamp": "2026-11-06 19:41:14",
+            "question": "決済方法",
+            "answer": "ニュウマン高輪でご利用いただける決済方法についてご案内いたします。\n\n**ご利用可能な決済方法**\n\n- 現金\n- クレジットカード（ルミネカード／ビューカード、その他各種カード）\n- QR決済\n- 電子マネー\n- 商品券\n- teppay（モバイルSuica・モバイルPASMOアプリ内のコード決済）\n\n※ QuickPayはご利用いただけません。\n<CITATION file=\"c0d3c581-ffd1-41a8-947e-1a19ecf8e675\" filename=\"NEWoMan高輪共通情報一覧_20261106.md\" page=0 />\n\n**キャッシュレス専用ショップのご注意**\n\n以下のショップでは**現金払いがご利用いただけません**。クレジットカード等のキャッシュレス決済をご利用ください。\n\n| フロア | ショップ名 |\n|---|---|\n| South 1F | ゼロコーナー |\n| North 1F | ポスタジオ |\n| North 2F | ニコライ バーグマン |\n| South 4F | リゴ スパニッシュ イタリアン、蕎麦 豊田、焼肉 たかなわ、ソー コーヒー ロースターズ |\n| North 4F | ブリング |\n| North 5F | スーパーロウ |\n| LUFTBAUM 28F | ループス、高輪それがし、〆蕎麦 燦々 |\n| MIMURE 2F | オガワコーヒーラボラトリー |\n\n**ルミネカードWEB決済サービス**\n\nご来店いただかなくても、ショップからお届けするURLでルミネカード（ビューカード）を使ってオンライン決済が可能です。ルミネカードご利用で5%オフが適用されます。\n詳しくは[こちら](https://www.lumine.ne.jp/webpay/)をご覧ください。"
+          },
+          {
+            "timestamp": "2026-11-06 12:57:24",
+            "question": "いまサウス2階　トイレ",
+            "answer": "**South・2Fにはお手洗いがございません。**\n\n最寄りのお手洗いは **South・1F** または **South・3F** にございます。エレベーターまたはエスカレーターをご利用ください。\n<CITATION file=\"c0d3c581-ffd1-41a8-947e-1a19ecf8e675\" filename=\"NEWoMan高輪共通情報一覧_20261106.md\" page=0 />\n\n詳しい場所は、デジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          },
+          {
+            "timestamp": "2026-11-03 14:21:29",
+            "question": "south2Fのどこでベビーカーを借りられるか",
+            "answer": "South・2Fのベビーカー貸出スペースについてご案内いたします。\n<CITATION file=\"81b83a13-0ef3-4fc8-a56c-eecfcc6afbb2\" filename=\"Internal Knowledge\" page=0 />\n\n**South・2F「ベビーカー貸出スペース」** にてお借りいただけます。\n\n詳しい場所はデジタルフロアガイドでご確認いただけます。\n詳しい行き方は、デジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          },
+          {
+            "timestamp": "2026-11-03 14:17:53",
+            "question": "ベビーカー貸し出し",
+            "answer": "ニュウマン高輪のベビーカー貸し出しについてご案内いたします。\n<CITATION file=\"136a6a71-7b9b-48d6-bad9-d4f85db7c315\" filename=\"Internal Knowledge\" page=0 />\n\n**館内でのご利用（無料）**\n\n| 場所 | 詳細 |\n|---|---|\n| South・2F | ベビーカー貸出スペース |\n| North・2F | ベビーカー貸出スペース |\n| South・4F | サービスカウンター（受付時間：11:00〜20:00） |\n\n※生後1か月〜35か月頃まで（体重15kg以下）のお子様がご利用いただけます。\nご利用後は元の場所にご返却をお願いいたします。\n\n**館外でのご利用（有料）**\n館外でのご利用をご希望の場合は、**館外 South・2F「Area Information & Mobility」** にてベビカル（有料）をお貸し出しいたしております。\n\n詳しい場所は、デジタルフロアガイドをご利用ください。[デジタルフロアガイドはこちら](https://platinumaps.jp/d/newoman-takanawa)"
+          }
+        ]
+      },
+      "report_file": "reports/2026-11.html",
+      "unanswered_file": "reports/2026-11_unanswered.html"
     }
   ]
 }
